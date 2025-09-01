@@ -1,0 +1,21 @@
+{
+  "name": "verity-desafio-qa-backend",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress run"
+  },
+  "keywords": [],
+  "author": "Ramiro Brandão",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@bahmutov/cy-api": "^2.2.6",
+    "@faker-js/faker": "^10.0.0",
+    "cypress": "^15.0.0",
+    "cypress-mochawesome-reporter": "^4.0.2",
+    "mochawesome": "^7.1.3",
+    "mochawesome-merge": "^4.3.0",
+    "mochawesome-report-generator": "^6.2.0"
+  }
+}
