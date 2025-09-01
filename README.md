@@ -14,7 +14,7 @@ O projeto foi organizado usando estruturas com cenários de sucesso e erro valid
 
 ## Documentação dos testes 
 
-- Acessar o link: [Documentação ServeRest Backend - BDD](LINK DA DOC)
+- Acessar o link: [Documentação ServeRest Backend - BDD](https://github.com/ramirobrandao/verity-desafio-qa-backend/blob/main/cypress/docs/Documenta%C3%A7%C3%A3o%20ServeRest%20Backend%20-%20BDD.pdf)
 
 ## Documentação da API ServeRest
 
