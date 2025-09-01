@@ -38,7 +38,7 @@ Para verificar a instalação do NodeJS (deve retornar a versão algo como v22.1
 
 ``node -v `` 
 
-Para verificar a instalação do gerenciador de pacoted NPM (deve retornar a versão algo como v10.7.0):
+Para verificar a instalação do gerenciador de pacoted NPM (deve retornar a versão algo como v11.5.1):
 
 ``npm -v ``
 - Acessar o link [https://git-scm.com/downloads](https://git-scm.com/downloads), baixar e instalar o Git/GitBash;
