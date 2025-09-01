@@ -19,7 +19,7 @@ Cypress.Commands.add('getUserById', id => {
 Cypress.Commands.add('getUserNotFound', id => {
   cy.api({
     method: 'GET',
-    url: `usuarios/11111`
+    url: `usuarios/11111111111111`
   }).then(response => {
     return response
   })

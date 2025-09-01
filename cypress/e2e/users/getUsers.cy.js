@@ -27,7 +27,7 @@ describe('GET method', () => {
     it('get a user not found', () => {
         cy.request({
             method: 'GET',
-            url: `https://serverest.dev/usuarios/11111111111`,
+            url: `https://serverest.dev/usuarios/1111111111AAAAAA`,
             failOnStatusCode: false
         }).as('getUserNotFound');
 
