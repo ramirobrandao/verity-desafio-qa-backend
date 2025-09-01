@@ -53,3 +53,6 @@ Para verificar a instalação do gerenciador de pacoted NPM (deve retornar a ver
 - No terminal do VSCode deve ser executado o seguinte comando para que o Cypress seja executado em modo headless:
 
 `` npx cypress run``
+
+<img width="732" height="278" alt="image" src="https://github.com/user-attachments/assets/5069caab-9688-41c3-be18-5782e32843c0" />
+
